@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Exchange.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label HorizontalOptions="Center">Pln</Label>
+            <Entry
+                x:Name="Pln"
+                Placeholder="Wpisz kwotę w PLN"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill" />
+
+            <HorizontalStackLayout>
+                <RadioButton x:Name="Dolar" Content="USD" GroupName="waluta"></RadioButton>
+                <Label Text="Kurs:"></Label>
+                <Entry x:Name="DolarKurs" Text="3,63" ></Entry>
+            </HorizontalStackLayout>
+            
+            <HorizontalStackLayout>
+            <RadioButton x:Name="Euro" Content="EUR" GroupName="waluta"></RadioButton>
+                <Label Text="Kurs:"></Label>
+                <Entry x:Name="EuroKurs" Text="4,20" ></Entry>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <RadioButton x:Name="Funt" Content="FUNT" GroupName="waluta"></RadioButton>
+                <Label Text="Kurs:" ></Label>
+                <Entry x:Name="FuntKurs" Text="5,00" ></Entry>
+
+            </HorizontalStackLayout>
+
+
+
+
+            <Button
+                x:Name="CounterBtn"
+                Text="przelicz" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+            <Label HorizontalOptions="Center" >wynik:</Label>
+            <Label
+                HorizontalOptions="Center"          
+                x:Name="Usd" />
+        </VerticalStackLayout>  
+    </ScrollView>
+
+</ContentPage>
